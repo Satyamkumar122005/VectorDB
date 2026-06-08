@@ -50,7 +50,7 @@ Answer
 
 You need **3 things** installed on your Windows laptop:
 
-1. **MSYS2** (gives you g++ compiler)
+1. **MSYS2** (gives you c++ compiler)
 2. **Git**
 3. **Ollama** (runs the local AI models)
 
@@ -84,7 +84,7 @@ pacman -S mingw-w64-ucrt-x86_64-gcc
    ```
    g++ --version
    ```
-   You should see something like `g++ (GCC) 15.x.x`
+   You should see something like `c++ (GCC) 15.x.x`
 
 ---
 
